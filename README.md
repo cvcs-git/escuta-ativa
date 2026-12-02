@@ -38,18 +38,25 @@ As lições não usam IA, o que reduz o risco de instruções incorretas nos con
 
 ## Acessibilidade
 
-- Alvos de toque de no mínimo 88 px (cerca de 14 mm), conforme estudos com pessoas acima de 65 anos.
+- Botões principais com no mínimo 88 px de altura (cerca de 14 mm), conforme estudos com pessoas acima de 65 anos. Os botões redondos Voltar e Som medem 56 px na tela, com área de toque ampliada ao redor.
 - Letra base de 20 px, ajustável para 23 px ou 26 px.
 - Fonte [Atkinson Hyperlegible Next](https://www.brailleinstitute.org/freefont/), desenvolvida pelo Braille Institute para pessoas com baixa visão.
 - Contraste mínimo de 4,5:1. Os ícones vêm acompanhados de texto; os únicos botões só com ícone, Voltar e Som, têm o mesmo formato, ficam sempre no mesmo lugar e trazem o nome para leitores de tela.
+- Cabeçalho simétrico: Voltar e Som com a mesma forma e o título no centro exato da tela.
 - Navegação com no máximo dois níveis.
 - Botão de silêncio na tela inicial e nas telas internas: corta a fala na hora e confirma a mudança em palavras ("Som desligado").
 - Leitura em voz de todas as respostas e confirmação do texto falado antes do envio.
 - Destaque palavra por palavra do trecho que está sendo lido, para que pessoas com pouca familiaridade com a leitura acompanhem o áudio com os olhos. O botão cujo nome é falado ganha um contorno.
+- Textos sobre uma bandeja opaca ("folha de leitura") no menu, no Perguntar e no Isso é golpe?, para que as ondas animadas do fundo não atrapalhem a leitura, como relataram os usuários.
 - Ilustrações de tela em cada passo das lições, indicando onde tocar.
 - Botões com sombra que "afundam" ao toque, confirmando visualmente a ação.
 - Linguagem simples, sem termos em inglês.
 - Respeito à preferência do sistema por menos animação.
+- Representatividade: o símbolo do aplicativo usa um tom de marrom que representa pessoas negras.
+
+**Verificação.** O [axe-core](https://github.com/dequelabs/axe-core) não aponta violações das regras WCAG 2.2 (níveis A e AA) nas nove telas e estados principais, em celulares de 320 a 390 px de largura e com os tamanhos de letra Normal e Maior.
+
+**Limitação conhecida.** Na tela de Ajustes, com a letra Maior em celulares de 360 px de largura, o par de botões "Devagar / Normal" ultrapassa a largura da tela em poucos pixels e permite arrastar a página para o lado.
 
 ## Tratamento de falhas
 
