@@ -2,7 +2,7 @@
  * Peças de desenho das ilustrações: moldura do celular, dedo com círculo pulsando,
  * cabeçalhos, ícones de apps, listas, conversas e botões.
  *
- * Todas as ilustrações do app (lições e, em breve, respostas do assistente) são
+ * Todas as ilustrações do app (lições e respostas do assistente) são
  * montadas com estas peças, para manter uma estética única. São desenhos genéricos,
  * sem marcas, porque cada celular e cada aplicativo mostra telas um pouco diferentes.
  *
